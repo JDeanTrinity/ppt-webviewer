@@ -3,8 +3,8 @@
            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
            xsi:type="ContentApp">
 
-  <!-- Keep this Id unchanged: presentations that already use the add-in reference it. -->
-  <Id>c268f6e5-8381-41ed-a847-2fe4ffe661cc</Id>
+  <!-- Our own Id: never change it once deployed. Presentations that use the add-in reference it. -->
+  <Id>a9c8bcc0-73a6-4b7f-b0b1-c76f80303249</Id>
   <Version>1.4.1.0</Version>
   <ProviderName>PeopleWorks Services</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
@@ -12,16 +12,16 @@
   <DisplayName DefaultValue="Live Website Viewer"/>
   <Description DefaultValue="Embed and display live websites directly inside PowerPoint slides. Each slide can have its own URL."/>
 
-  <IconUrl DefaultValue="https://<org>.github.io/ppt-webviewer/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://<org>.github.io/ppt-webviewer/icon-64.png"/>
-  <SupportUrl DefaultValue="https://<org>.github.io/ppt-webviewer/issues"/>
+  <IconUrl DefaultValue="https://jdeantrinity.github.io/ppt-webviewer/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://jdeantrinity.github.io/ppt-webviewer/icon-64.png"/>
+  <SupportUrl DefaultValue="https://github.com/jdeantrinity/ppt-webviewer/issues"/>
 
   <Hosts>
     <Host Name="Presentation"/>
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://<org>.github.io/ppt-webviewer/viewer.html"/>
+    <SourceLocation DefaultValue="https://jdeantrinity.github.io/ppt-webviewer/viewer.html"/>
     <RequestedWidth>800</RequestedWidth>
     <RequestedHeight>450</RequestedHeight>
   </DefaultSettings>
