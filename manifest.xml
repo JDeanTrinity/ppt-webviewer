@@ -4,7 +4,7 @@
            xsi:type="ContentApp">
 
   <!-- Keep this Id unchanged: presentations that already use the add-in reference it. -->
-  <Id>e2b7c1a0-1234-5678-9abc-def012345678</Id>
+  <Id>c268f6e5-8381-41ed-a847-2fe4ffe661cc</Id>
   <Version>1.4.1.0</Version>
   <ProviderName>PeopleWorks Services</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
