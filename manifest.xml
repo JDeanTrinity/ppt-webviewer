@@ -12,16 +12,16 @@
   <DisplayName DefaultValue="Live Website Viewer"/>
   <Description DefaultValue="Embed and display live websites directly inside PowerPoint slides. Each slide can have its own URL."/>
 
-  <IconUrl DefaultValue="https://powerpointwebviewer.peopleworksservices.com/icon-32.png"/>
-  <HighResolutionIconUrl DefaultValue="https://powerpointwebviewer.peopleworksservices.com/icon-64.png"/>
-  <SupportUrl DefaultValue="https://github.com/peopleworks/powerpointwebviewer/issues"/>
+  <IconUrl DefaultValue="https://<org>.github.io/ppt-webviewer/icon-32.png"/>
+  <HighResolutionIconUrl DefaultValue="https://<org>.github.io/ppt-webviewer/icon-64.png"/>
+  <SupportUrl DefaultValue="https://<org>.github.io/ppt-webviewer/issues"/>
 
   <Hosts>
     <Host Name="Presentation"/>
   </Hosts>
 
   <DefaultSettings>
-    <SourceLocation DefaultValue="https://powerpointwebviewer.peopleworksservices.com/viewer.html"/>
+    <SourceLocation DefaultValue="https://<org>.github.io/ppt-webviewer/viewer.html"/>
     <RequestedWidth>800</RequestedWidth>
     <RequestedHeight>450</RequestedHeight>
   </DefaultSettings>
