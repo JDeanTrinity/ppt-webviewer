@@ -3,7 +3,6 @@
            xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
            xsi:type="ContentApp">
 
-  <!-- Our own Id: never change it once deployed. Presentations that use the add-in reference it. -->
   <Id>a9c8bcc0-73a6-4b7f-b0b1-c76f80303249</Id>
   <Version>1.4.1.0</Version>
   <ProviderName>PeopleWorks Services</ProviderName>
@@ -26,6 +25,5 @@
     <RequestedHeight>450</RequestedHeight>
   </DefaultSettings>
 
-  <!-- Restricted is enough: the add-in only stores its own settings (the URL). -->
   <Permissions>Restricted</Permissions>
 </OfficeApp>
